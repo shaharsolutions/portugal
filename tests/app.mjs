@@ -96,6 +96,11 @@ async function test(width, height, reduced) {
     assert.equal(count(".dishes article"), 8);
     assert.equal(count(".clock strong"), 4);
     assert.equal(count(".boarding"), 2);
+    assert.match(find(".boarding").textContent, /13:40/);
+    assert.match(find(".hotel-line").textContent, /הזמנה מאושרת/);
+    assert.match(find(".d1").textContent, /17:50/);
+    assert.match(find(".d1").textContent, /ערב/);
+    assert.match(find(".d1 .stop:nth-child(3)").textContent, /אפשרות/);
     for (let img of doc.images)
       assert(
         standalone
@@ -180,6 +185,15 @@ async function test(width, height, reduced) {
     assert.match(find("dialog [role=alert]").textContent, /לא ניתן/);
     const backup = data();
     backup.budget = 9123;
+    // A v1 backup from the previous deployment keeps user edits while the
+    // original flight, hotel and unmodified arrival-day defaults are fixed.
+    delete backup.factsRevision;
+    backup.flights[0].time = "01:40";
+    backup.hotel.booked = false;
+    backup.stops.find(s => s.id === "s0").when = "בוקר";
+    backup.stops.find(s => s.id === "s2").when = "אחר הצהריים";
+    backup.stops.find(s => s.id === "s2").optional = false;
+    backup.stops.find(s => s.id === "s1").title = "מזוודות - הערה אישית";
     Object.defineProperty(file, "files", {
       configurable: true,
       value: [{ size: 20000, text: async () => JSON.stringify(backup) }],
@@ -189,6 +203,16 @@ async function test(width, height, reduced) {
     assert.equal(data().budget, 9123);
     assert.equal(count("dialog"), 0);
     assert.equal(data().notes[4], "קפה");
+    assert.equal(data().factsRevision, 1);
+    assert.equal(data().flights[0].time, "13:40");
+    assert.equal(data().hotel.booked, true);
+    assert.equal(data().stops.find(s => s.id === "s0").when, "17:50");
+    assert.equal(data().stops.find(s => s.id === "s2").when, "ערב");
+    assert.equal(data().stops.find(s => s.id === "s2").optional, true);
+    assert.equal(data().stops.find(s => s.id === "s1").title, "מזוודות - הערה אישית");
+    assert.deepEqual(data().favorites, backup.favorites);
+    assert.deepEqual(data().visited, backup.visited);
+    assert.deepEqual(data().packed, backup.packed);
     await click("footer button:first-of-type");
     assert(count(".credit") >= 35);
     for (let img of doc.images)

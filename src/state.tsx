@@ -130,6 +130,30 @@ export function parseBackup(text: string): Trip {
     (o.hotel.url && !/^https:\/\//.test(o.hotel.url))
   )
     throw Error("invalid");
+  // Correct only matching original defaults once. Keep edits, notes, expenses,
+  // custom stops and subsequent edits to the corrected itinerary.
+  if (!o.factsRevision) {
+    const [outbound] = o.flights;
+    if (
+      outbound.from === "TLV" && outbound.to === "LIS" &&
+      outbound.date === "2027-02-18" && outbound.time === "01:40"
+    ) {
+      outbound.time = "13:40";
+    }
+    if (o.hotel.name === initial.hotel.name && o.hotel.address === initial.hotel.address) {
+      o.hotel.booked = true;
+    }
+    o.stops = o.stops.map((s) => {
+      if (s.id === "s0" && s.d === 1 && s.ref === "airport" && s.when === "בוקר") {
+        return { ...s, when: "17:50" };
+      }
+      if (s.id === "s2" && s.d === 1 && s.ref === "comercio" && s.when === "אחר הצהריים") {
+        return { ...s, when: "ערב", optional: true };
+      }
+      return s;
+    });
+    o.factsRevision = 1;
+  }
   return o;
 }
 export function loadTrip() {
