@@ -1,0 +1,182 @@
+{
+  "hotel": {
+    "name": "Lisboa Pessoa Hotel",
+    "address": "Rua da Oliveira ao Carmo 8, Lisboa",
+    "lat": 38.71256,
+    "lng": -9.14148,
+    "hours": "קבלה 24 שעות · צ׳ק אין מ־15:00, צ׳ק אאוט עד 12:00. אפשר להשאיר מזוודות בהגעה מוקדמת.",
+    "price": "",
+    "url": "https://www.artsoulgroup.com/lisboapessoahotel/en/faqs/"
+  },
+  "airport": {
+    "name": "Aeroporto Humberto Delgado (LIS)",
+    "address": "Alameda das Comunidades Portuguesas, Lisboa",
+    "lat": 38.76913,
+    "lng": -9.12858,
+    "hours": "בודקים טרמינל ושעת התייצבות מול חברת התעופה.",
+    "price": "",
+    "url": "https://www.lisbonairport.pt/en/lis/home"
+  },
+  "comercio": {
+    "name": "Praça do Comércio",
+    "address": "Praça do Comércio, Lisboa",
+    "lat": 38.70762,
+    "lng": -9.13643,
+    "hours": "כיכר פתוחה על גדת הנהר",
+    "price": "ללא תשלום",
+    "url": "https://www.visitlisboa.com/en/places/praca-do-comercio-terreiro-do-paco"
+  },
+  "alfama": {
+    "name": "Alfama",
+    "address": "Largo do Chafariz de Dentro, Lisboa",
+    "lat": 38.71123,
+    "lng": -9.12805,
+    "hours": "נקודת מוצא לשיטוט בשכונה",
+    "price": "ללא תשלום",
+    "url": "https://www.visitlisboa.com/en/places/alfama"
+  },
+  "tram": {
+    "name": "Elétrico 28E",
+    "address": "Praça Martim Moniz, Lisboa",
+    "lat": 38.715206,
+    "lng": -9.136083,
+    "hours": "ממרטים מוניז לכיוון קמפו דה אוריקה. כדאי לבדוק שינויים בקו ביום הנסיעה.",
+    "price": "3.50 € לאדם ברכישה בחשמלית",
+    "url": "https://www.carris.pt/en/travel/carreiras/28e/"
+  },
+  "luzia": {
+    "name": "Miradouro de Santa Luzia",
+    "address": "Largo de Santa Luzia, Lisboa",
+    "lat": 38.71163,
+    "lng": -9.13037,
+    "hours": "תצפית פתוחה",
+    "price": "ללא תשלום",
+    "url": "https://www.visitlisboa.com/en/places/miradouro-de-santa-luzia"
+  },
+  "baixa": {
+    "name": "Baixa",
+    "address": "Rua Augusta, Lisboa",
+    "lat": 38.7108,
+    "lng": -9.1376,
+    "hours": "מדרחוב · שעות החנויות משתנות",
+    "price": "ללא תשלום",
+    "url": "https://www.visitlisboa.com/en/places/rua-augusta"
+  },
+  "chiado": {
+    "name": "Chiado",
+    "address": "Praça Luís de Camões, Lisboa",
+    "lat": 38.7107,
+    "lng": -9.143,
+    "hours": "נקודת מוצא לשיטוט · שעות החנויות משתנות",
+    "price": "ללא תשלום",
+    "url": "https://www.visitlisboa.com/en/places/chiado-41699ec3-eda7-414e-a9c1-e985f2f0efb7"
+  },
+  "belem": {
+    "name": "Belém",
+    "address": "Jardim da Praça do Império, Lisboa",
+    "lat": 38.69607,
+    "lng": -9.20602,
+    "hours": "נקודת מוצא לשיטוט בבלם",
+    "price": "ללא תשלום",
+    "url": "https://www.visitlisboa.com/en/regions/belem"
+  },
+  "monastery": {
+    "name": "Mosteiro dos Jerónimos",
+    "address": "Praça do Império, Lisboa",
+    "lat": 38.69776,
+    "lng": -9.20662,
+    "hours": "שלישי עד ראשון 09:30–17:30 · כניסה אחרונה ב־17:00",
+    "price": "18 € למבוגר לפני עמלות",
+    "url": "https://www.visitlisboa.com/en/about-turismo-lisboa/associates/jeronimos-monastery"
+  },
+  "tower": {
+    "name": "Torre de Belém",
+    "address": "Av. Brasília, Lisboa",
+    "lat": 38.69161,
+    "lng": -9.21594,
+    "hours": "שלישי עד ראשון 09:30–17:30 · כניסה אחרונה ב־17:00. לביקור בפנים בוחרים שעה מראש.",
+    "price": "15 € למבוגר לפני עמלות · מבחוץ חינם",
+    "url": "https://www.visitlisboa.com/en/places/torre-de-belem"
+  },
+  "lx": {
+    "name": "LX Factory",
+    "address": "Rua Rodrigues de Faria 103, Lisboa",
+    "lat": 38.70255,
+    "lng": -9.17863,
+    "hours": "השעות משתנות בין העסקים. שוק LX מתקיים בימי ראשון.",
+    "price": "",
+    "url": "https://www.visitlisboa.com/en/events/lx-market"
+  },
+  "rossio": {
+    "name": "Estação do Rossio",
+    "address": "Rua 1º de Dezembro, Lisboa",
+    "lat": 38.71426,
+    "lng": -9.14117,
+    "hours": "התחנה פתוחה 05:59–01:01 · בודקים את שעת הרכבת לסינטרה בנפרד",
+    "price": "2.60 € לאדם לכיוון, 4 אזורים",
+    "url": "https://www.cp.pt/info/en/w/trains-timetables-pdf"
+  },
+  "pena": {
+    "name": "Palácio Nacional da Pena",
+    "address": "Parque da Pena, Estrada da Pena, Sintra",
+    "lat": 38.7879,
+    "lng": -9.3876,
+    "hours": "הארמון 09:30–18:30 · הפארק מ־09:00. השעה בכרטיס היא לכניסה לארמון. השאירו זמן לעלייה מהשער.",
+    "price": "20 € למבוגר לביקור הבסיסי בפארק ובארמון",
+    "url": "https://www.parquesdesintra.pt/en/parks-monuments/park-and-national-palace-of-pena/essential-visit/"
+  },
+  "quinta": {
+    "name": "Quinta da Regaleira",
+    "address": "Rua Barbosa du Bocage, Sintra",
+    "lat": 38.79557,
+    "lng": -9.39765,
+    "hours": "בפברואר 10:00–18:30 · כניסה אחרונה ב־17:30. בוחרים שעה מראש. הארמון נסגר ב־18:00.",
+    "price": "20 € למבוגר בביקור עצמאי",
+    "url": "https://www.regaleira.pt/en/visitas"
+  },
+  "sintra": {
+    "name": "Centro Histórico de Sintra",
+    "address": "Praça da República, Sintra",
+    "lat": 38.79693,
+    "lng": -9.39096,
+    "hours": "נקודת מוצא לשיטוט במרכז העתיק",
+    "price": "ללא תשלום",
+    "url": "https://www.visitportugal.com/en/content/discovering-sintra"
+  },
+  "cais": {
+    "name": "Estação do Cais do Sodré",
+    "address": "Estação do Cais do Sodré, Lisboa",
+    "lat": 38.70583,
+    "lng": -9.14472,
+    "hours": "התחנה פתוחה 05:00–01:30 · יש עבודות בקו לקשקאיש. בודקים זמני חזרה מראש.",
+    "price": "2.60 € לאדם לכיוון, 4 אזורים",
+    "url": "https://www.cp.pt/info/en/w/trains-timetables-pdf"
+  },
+  "cascais": {
+    "name": "Praia da Ribeira de Cascais",
+    "address": "Praia da Ribeira, Cascais",
+    "lat": 38.69666,
+    "lng": -9.41986,
+    "hours": "חוף במרכז קשקאיש",
+    "price": "ללא תשלום",
+    "url": "https://www.visitcascais.com/en/partners/praia-da-ribeira"
+  },
+  "boca": {
+    "name": "Boca do Inferno",
+    "address": "Av. Rei Humberto II de Itália 642, Cascais",
+    "lat": 38.69127,
+    "lng": -9.43068,
+    "hours": "תצפית על האוקיינוס · מומלץ להגיע באור יום",
+    "price": "ללא תשלום",
+    "url": "https://www.visitcascais.com/en/partners/boca-do-inferno"
+  },
+  "timeout": {
+    "name": "Time Out Market Lisboa",
+    "address": "Mercado da Ribeira, Av. 24 de Julho, Lisboa",
+    "lat": 38.70694,
+    "lng": -9.14556,
+    "hours": "ראשון עד רביעי 10:00–00:00 · חמישי עד שבת 10:00–02:00",
+    "price": "לפי הדוכן והמנה",
+    "url": "https://www.timeout.com/time-out-market-lisboa/things-to-do/time-out-market-lisboa"
+  }
+}

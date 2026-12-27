@@ -1,0 +1,33 @@
+{
+  "name": "portugal-here-we-go",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node package-app.mjs",
+    "preview": "vite preview",
+    "standalone": "npm run build && node package-app.mjs --standalone",
+    "test": "npm run standalone && node tests/offline.mjs && node tests/app.mjs",
+    "pages": "npm run build && node package-app.mjs --pages"
+  },
+  "dependencies": {
+    "@fontsource-variable/heebo": "5.3.0",
+    "lucide-react": "0.577.0",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.2.2",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.4",
+    "tailwindcss": "4.2.2",
+    "typescript": "5.9.3",
+    "vite": "7.3.1"
+  },
+  "overrides": {
+    "rollup": "4.64.7",
+    "esbuild": "0.27.3"
+  }
+}

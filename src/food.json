@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Pastel de Nata",
+    "description": "בבלם קוראים לו פסטל דה בלם. נשבור את הבצק הפריך לשניים ונפזר קינמון על הקרם החם.",
+    "price": "€1.60 ליחידה",
+    "place": "Pastéis de Belém",
+    "address": "Rua de Belém 84-92, Lisboa",
+    "lat": 38.69751,
+    "lng": -9.20323,
+    "url": "https://pasteisdebelem.pt/menu/?lang=en",
+    "hours": "כל יום 08:00–21:00 בחורף"
+  },
+  {
+    "name": "Bifana",
+    "description": "פרוסות דקות של בשר חזיר בשום ויין לבן, בלחמנייה שסופגת את הרוטב. נאכל בעמידה ליד הדלפק.",
+    "price": "כ־€3.50 לכריך",
+    "place": "As Bifanas do Afonso",
+    "address": "Rua da Madalena 146, Lisboa",
+    "lat": 38.71153,
+    "lng": -9.13565,
+    "url": "https://lisbonline.com/lisbon-restaurants/as-bifanas-do-afonso/",
+    "hours": "ב׳ עד ו׳ סביב 08:00–18:30. השעות משתנות, כדאי לבדוק לפני היציאה."
+  },
+  {
+    "name": "Bacalhau à Brás",
+    "description": "שבבי בקלה מומלחת, ביצים רכות וגפרורי תפוחי אדמה מטוגנים. נזמין למרכז השולחן ונראה מי ייקח את הביס האחרון.",
+    "price": "€15.50 בערב",
+    "place": "Taberna da Baixa",
+    "address": "Rua dos Fanqueiros 161-163, Lisboa",
+    "lat": 38.7116,
+    "lng": -9.13644,
+    "url": "https://www.tabernadabaixa.pt/menus-2",
+    "hours": "ארוחת ערב 18:30–22:00, בשבת מ־18:00. כדאי לאשר מראש."
+  },
+  {
+    "name": "Frango Piri-Piri",
+    "description": "עוף שנצלה לאט על שיפוד מסתובב. נבקש את הרוטב החריף בצד ונתחיל בטיפה אחת.",
+    "price": "כ־€13.50 לעוף, בלי תוספות",
+    "place": "Bonjardim",
+    "address": "Travessa de Santo Antão 11, Lisboa",
+    "lat": 38.7159,
+    "lng": -9.14056,
+    "url": "https://elpais.com/gastronomia/2026-02-10/barato-sencillo-y-popular-donde-comer-frango-el-iconico-pollo-portugues-que-combate-la-gentrificacion-en-lisboa.html",
+    "hours": "כל יום 12:00–23:30"
+  },
+  {
+    "name": "Polvo à Lagareiro",
+    "description": "תמנון צלוי בשמן זית ושום. נשמור פרוסת לחם קטנה לסוף, כשיישאר רק הרוטב בצלחת.",
+    "price": "€21 בערב",
+    "place": "Taberna da Baixa",
+    "address": "Rua dos Fanqueiros 161-163, Lisboa",
+    "lat": 38.7116,
+    "lng": -9.13644,
+    "url": "https://www.tabernadabaixa.pt/menus-2",
+    "hours": "ארוחת ערב 18:30–22:00, בשבת מ־18:00. כדאי לאשר מראש."
+  },
+  {
+    "name": "Ginjinha",
+    "description": "כוסית קטנה של ליקר דובדבנים חמצמצים ליד כיכר רוסיו. ננסה אחת עם פרי ואחת בלי.",
+    "price": "כ־€1.50–1.80 לכוסית",
+    "place": "A Ginjinha Espinheira",
+    "address": "Largo de São Domingos 8, Lisboa",
+    "lat": 38.7147,
+    "lng": -9.13906,
+    "url": "https://lisbonline.com/lisbon-restaurants/a-ginjinha/",
+    "hours": "כל יום 09:00–22:00"
+  },
+  {
+    "name": "Travesseiros de Sintra",
+    "description": "כרית של בצק עלים במילוי קרם שקדים וחלמונים. כדאי לטעום כשהיא עוד חמימה.",
+    "price": "€8.80 לרביעייה באתר",
+    "place": "Casa Piriquita I",
+    "address": "Rua das Padarias 1, Sintra",
+    "lat": 38.79671,
+    "lng": -9.39053,
+    "url": "https://piriquita.pt/products/travesseiro-da-piriquita",
+    "hours": "ב׳ עד ו׳ 08:30–19:00, שבת וראשון 08:30–19:30"
+  },
+  {
+    "name": "Queijadas",
+    "description": "טארטלטים קטנים עם גבינה טרייה וקינמון בקליפה פריכה. ניקח כמה לדרך חזרה ברכבת.",
+    "price": "€7.50 לשישייה באתר",
+    "place": "Casa Piriquita II",
+    "address": "Rua das Padarias 18, Sintra",
+    "lat": 38.7963,
+    "lng": -9.39075,
+    "url": "https://piriquita.pt/products/queijadas-da-piriquita-pacote",
+    "hours": "ב׳ עד ו׳ 10:00–18:00, שבת וראשון 10:30–18:30"
+  }
+]
